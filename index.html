@@ -2,428 +2,686 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Bibhab Mukhopadhyay — software developer at Pyro AI, focused on CRM: interfaces and integrations that help teams manage relationships, pipelines, and day-to-day operations. Personal projects below are separate from employer work."
+    />
+    <meta name="theme-color" content="#f4f6fb" />
+    <meta property="og:title" content="Bibhab Mukhopadhyay | Software Developer · CRM · Pyro AI" />
+    <meta
+      property="og:description"
+      content="Building CRM at Pyro AI — calm, dependable web surfaces for customer records, pipelines, and ops — grounded in React and solid APIs. Portfolio side projects live below."
+    />
+    <meta property="og:type" content="website" />
+    <title>Bibhab Mukhopadhyay | Software Developer · CRM · Pyro AI</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
-    <nav id="desktop-nav">
-      <div class="logo">BIBHAB MUKHOPADHYAY</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <a class="logo" href="#home" aria-label="Bibhab Mukhopadhyay — home">BM.</a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">BIBHAB MUKHOPADHYAY</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img
-          src="./assets/profile-pic.jpg"
-          alt="Bibhab Mukhopadhyay profile picture"
-        />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Bibhab Mukhopadhyay</h1>
-        <p class="section__text__p2">Full Stack Developer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/Resume-Bibhab.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/in/bibhab-mukhopadhyay-898303241'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/BIBHAB22'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="assets\about-pic.jpg"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>1.5 Years <br />Frontend Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.Tech in Computer Science</p>
+      </nav>
+      <button
+        class="hamburger"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        data-menu-toggle
+      >
+        <span class="hamburger__bar" aria-hidden="true"></span>
+        <span class="hamburger__bar" aria-hidden="true"></span>
+        <span class="hamburger__bar" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <nav aria-label="Mobile">
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="#home">Home</a></li>
+          <li><a class="mobile-menu__link" href="#about">About</a></li>
+          <li><a class="mobile-menu__link" href="#skills">Skills</a></li>
+          <li><a class="mobile-menu__link" href="#projects">Projects</a></li>
+          <li><a class="mobile-menu__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <main id="main">
+      <section class="hero section" id="home">
+        <div class="hero__grid">
+          <div class="hero__text">
+            <p class="eyebrow">Software developer · CRM · Pyro AI</p>
+            <h1 class="hero__name">Bibhab Mukhopadhyay</h1>
+            <p class="hero__tagline">
+              Most of my energy at <strong>Pyro AI</strong> goes into <strong>CRM</strong> — the layer where relationships,
+              pipelines, and operational truth meet the browser. I craft interfaces that stay legible under real volume,
+              stitch them to dependable APIs, and leave behind code the next engineer can extend with confidence.
+            </p>
+            <ul class="hero__pills" aria-label="Primary focus and technologies">
+              <li>CRM</li>
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>Node.js</li>
+              <li>REST APIs</li>
+              <li>Vercel</li>
+            </ul>
+            <p class="hero__sub">
+              That experience sits alongside <strong>my completed B.Tech in Computer Science from Academy of Technology</strong>
+              · CGPA <strong>8.24</strong>. The case studies below are <strong>personal builds</strong> —
+              they showcase how I learn and ship outside my employer roadmap.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="assets/Resume-Bibhab.pdf" download>Download resume</a>
+              <a class="btn btn--ghost" href="#contact">Get in touch</a>
             </div>
           </div>
-          <div class="text-container">
+          <div class="hero__visual">
+            <div class="hero__portrait">
+              <img
+                src="assets/profile.png"
+                alt="Bibhab Mukhopadhyay"
+                width="413"
+                height="531"
+                loading="eager"
+                class="hero__portrait-img"
+              />
+            </div>
+          </div>
+        </div>
+        <a class="section-down" href="#about" aria-label="Scroll to about">
+          <span class="section-down__text">About</span>
+          <span class="section-down__chev" aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section class="section section--about" id="about">
+        <header class="section__head">
+          <p class="eyebrow">Overview</p>
+          <h2 class="section__title">About</h2>
+          <p class="section__lede">
+            I build <strong>CRM</strong> product at <strong>Pyro AI</strong> — turning relationship data into interfaces and
+            workflows operators can trust day after day.
+          </p>
+        </header>
+        <div class="about__layout">
+          <div class="about__panel about__panel--intro">
+            <h3 class="about__h3">How I work</h3>
             <p>
-              I am a passionate technophile, constantly driven to expand my
-              knowledge in various domains of technology. Ever since my
-              childhood, I aspired to become an engineer, but as I grew older, I
-              discovered a profound interest in the software field. To pursue my
-              passion, I enrolled in BTech CSE, building upon the foundation of
-              my exceptional academic performance. During my 12th grade, I
-              achieved an impressive 86% marks from Chinsurah Deshbandhu
-              Memorial High School, which propelled me towards my current
-              educational journey at the esteemed Academy of Technology (AOT),
-              where I am currently a 3rd year student. Maintaining a stellar
-              track record, my current YGPA stands at an impressive 8.67. As
-              part of my growth, I have successfully developed a range of
-              captivating projects, which can be explored in detail under the
-              Projects tab. I genuinely hope that these projects resonate with
-              you and showcase my dedication and skill in this field. Looking
-              ahead, I am excited to continue my quest for knowledge by delving
-              into new technologies, thereby broadening my expertise even
-              further.
+              My time goes into the parts of <strong>CRM</strong> users live in: accounts, timelines, handoffs, pipeline
+              health — anywhere the story has to stay coherent even when the underlying data isn’t pretty. I bias toward
+              layouts that scan fast under load, flows that respect muscle memory, and API boundaries so predictable the UI
+              rarely has to apologize for them.
+            </p>
+            <p>
+              Shipping looks like early clarity on edge cases, PRs someone can review without a map, and conventions that
+              make the next feature cheaper — not a rewrite. Accessibility and maintainability aren’t late-stage polish here;
+              they’re how enterprise software stays legible as the domain grows.
+            </p>
+            <p>
+              I graduated with a <strong>B.Tech in Computer Science</strong> from <strong>Academy of Technology</strong>
+              · CGPA <strong>8.24</strong>. That grounding shows up when CRM requirements get ambiguous — naming things well,
+              modeling carefully, and documenting decisions so the team isn’t guessing six months later.
             </p>
           </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>REACT JS</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
+          <div class="about__highlights" role="list">
+            <div class="highlight-card" role="listitem">
+              <span class="highlight-card__label">Focus</span>
+              <p class="highlight-card__value">Pyro AI</p>
+              <p class="highlight-card__meta">CRM platform · React · APIs · production web</p>
             </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MongoDB</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Express JS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
+            <div class="highlight-card" role="listitem">
+              <span class="highlight-card__label">Education</span>
+              <p class="highlight-card__value">B.Tech, Computer Science</p>
+              <p class="highlight-card__meta">Academy of Technology · CGPA 8.24</p>
+            </div>
+            <div class="highlight-card" role="listitem">
+              <span class="highlight-card__label">Operating style</span>
+              <p class="highlight-card__value">Ownership &amp; clarity</p>
+              <p class="highlight-card__meta">Thoughtful specs · semantic markup · reviews that respect the next reader</p>
             </div>
           </div>
         </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="Project-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Digicure</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/BIBHAB22/status0_project'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://digicure.vercel.app/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">FusionI</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/BIBHAB22/FusionI'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://fusioni-ai.vercel.app/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">India-Aura</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/BIBHAB22/India-Aura'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://india-aura.vercel.app/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-4.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">YumYard</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/BIBHAB22/Design-Dynamo_EC101A'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://yumyard-vert.vercel.app/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-5.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Skillverse</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/BABBS-CLG-PRJ/skillverse'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='http://skillverse-mu.vercel.app'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p>
-            <a href="mailto:bibhabindia@gmail.com">bibhabindia@gmail.com</a>
+      </section>
+
+      <section class="section" id="skills">
+        <header class="section__head">
+          <p class="eyebrow">Stack</p>
+          <h2 class="section__title">Skills</h2>
+          <p class="section__lede section__lede--narrow">
+            Day to day I sharpen this stack on real CRM screens at Pyro AI; the rings below also reflect muscle built on
+            personal projects where I experiment outside the roadmap.
           </p>
+        </header>
+        <svg class="skill-defs" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="skill-ring-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#2563eb" />
+              <stop offset="100%" stop-color="#7c3aed" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="skills__grid">
+          <div class="skill-block">
+            <h3 class="skill-block__title">Frontend</h3>
+            <ul class="skill-list" role="list">
+              <li class="skill-item" style="--i: 0" data-skill="html-css">
+                <div
+                  class="skill-dial"
+                  role="img"
+                  aria-label="HTML and CSS, 92 out of 100"
+                  tabindex="0"
+                >
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 92"
+                        data-skill-pct="92"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">92</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">HTML &amp; CSS</p>
+              </li>
+              <li class="skill-item" style="--i: 1" data-skill="js">
+                <div class="skill-dial" role="img" aria-label="JavaScript, 72 out of 100" tabindex="0">
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 72"
+                        data-skill-pct="72"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">72</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">JavaScript</p>
+              </li>
+              <li class="skill-item" style="--i: 2" data-skill="react">
+                <div class="skill-dial" role="img" aria-label="React, 82 out of 100" tabindex="0">
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 82"
+                        data-skill-pct="82"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">82</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">React</p>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3 class="skill-block__title">Backend &amp; data</h3>
+            <ul class="skill-list" role="list">
+              <li class="skill-item" style="--i: 3" data-skill="node">
+                <div class="skill-dial" role="img" aria-label="Node.js, 74 out of 100" tabindex="0">
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 74"
+                        data-skill-pct="74"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">74</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">Node.js</p>
+              </li>
+              <li class="skill-item" style="--i: 4" data-skill="express">
+                <div class="skill-dial" role="img" aria-label="Express, 72 out of 100" tabindex="0">
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 72"
+                        data-skill-pct="72"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">72</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">Express</p>
+              </li>
+              <li class="skill-item" style="--i: 5" data-skill="mongo">
+                <div class="skill-dial" role="img" aria-label="MongoDB, 85 out of 100" tabindex="0">
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 85"
+                        data-skill-pct="85"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">85</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">MongoDB</p>
+              </li>
+            </ul>
+          </div>
+          <div class="skill-block">
+            <h3 class="skill-block__title">Workflow</h3>
+            <ul class="skill-list" role="list">
+              <li class="skill-item" style="--i: 6" data-skill="git">
+                <div
+                  class="skill-dial"
+                  role="img"
+                  aria-label="Git and GitHub, 76 out of 100"
+                  tabindex="0"
+                >
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 76"
+                        data-skill-pct="76"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">76</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">Git &amp; GitHub</p>
+              </li>
+              <li class="skill-item" style="--i: 7" data-skill="deploy">
+                <div class="skill-dial" role="img" aria-label="Deployment and Vercel, 88 out of 100" tabindex="0">
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 88"
+                        data-skill-pct="88"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">88</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">Deploy (Vercel)</p>
+              </li>
+              <li class="skill-item" style="--i: 8" data-skill="a11y">
+                <div
+                  class="skill-dial"
+                  role="img"
+                  aria-label="Responsive design and accessibility, 68 out of 100"
+                  tabindex="0"
+                >
+                  <svg class="skill-dial__svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <g transform="rotate(-90 50 50)">
+                      <circle class="skill-dial__track" pathLength="100" cx="50" cy="50" r="40" fill="none" />
+                      <circle
+                        class="skill-dial__ring"
+                        pathLength="100"
+                        cx="50"
+                        cy="50"
+                        r="40"
+                        fill="none"
+                        style="--pct: 68"
+                        data-skill-pct="68"
+                      />
+                    </g>
+                  </svg>
+                  <div class="skill-dial__hover" aria-hidden="true">
+                    <span class="skill-dial__pct">68</span
+                    ><span class="skill-dial__unit">%</span>
+                  </div>
+                </div>
+                <p class="skill-item__label">Responsive / a11y</p>
+              </li>
+            </ul>
+          </div>
         </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p>
-            <a href="https://linkedin.com/in/bibhab-mukhopadhyay-898303241"
-              >LinkedIn</a
-            >
+      </section>
+      <noscript>
+        <style>
+          #skills .skill-dial__ring {
+            stroke-dashoffset: calc(100 - var(--pct, 0)) !important;
+          }
+          #skills .skill-dial__hover {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: auto;
+            background: linear-gradient(160deg, rgba(255, 255, 255, 0.98) 0%, rgba(244, 246, 251, 0.99) 100%);
+          }
+        </style>
+      </noscript>
+
+      <section class="section section--projects" id="projects">
+        <header class="section__head">
+          <p class="eyebrow">Selected work</p>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__lede">
+            Personal repositories and demos — not affiliated with my employer. Each one is deployed; open the repo if you
+            want implementation detail.
           </p>
+        </header>
+        <div class="projects__grid">
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--a" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Digicure</h3>
+              <p class="project-card__role">Personal project · frontend · production deploy</p>
+              <p class="project-card__desc">
+                Healthcare-oriented web experience — responsive layout, clear flows, and deploy-ready assets on Vercel.
+              </p>
+              <ul class="chips" aria-label="Stack">
+                <li>React</li>
+                <li>UI</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  class="btn btn--small btn--ghost"
+                  href="https://github.com/BIBHAB22/status0_project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Code</a>
+                <a
+                  class="btn btn--small btn--primary"
+                  href="https://digicure.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Live</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--b" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">FusionI</h3>
+              <p class="project-card__role">Personal project · product UI · iterative UX</p>
+              <p class="project-card__desc">
+                AI-facing product surface — emphasis on readable states, loading paths, and a cohesive desktop/mobile shell.
+              </p>
+              <ul class="chips" aria-label="Stack">
+                <li>Web app</li>
+                <li>AI UX</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  class="btn btn--small btn--ghost"
+                  href="https://github.com/BIBHAB22/FusionI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Code</a>
+                <a
+                  class="btn btn--small btn--primary"
+                  href="https://fusioni-ai.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Live</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--c" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">India-Aura</h3>
+              <p class="project-card__role">Personal project · marketing site · content-led UI</p>
+              <p class="project-card__desc">
+                Campaign-style landing stack — typography, imagery, and breakpoints tuned for discovery and share-outs.
+              </p>
+              <ul class="chips" aria-label="Stack">
+                <li>Frontend</li>
+                <li>Content</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  class="btn btn--small btn--ghost"
+                  href="https://github.com/BIBHAB22/India-Aura"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Code</a>
+                <a
+                  class="btn btn--small btn--primary"
+                  href="https://india-aura.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Live</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--d" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">YumYard</h3>
+              <p class="project-card__role">Course module · design systems thinking</p>
+              <p class="project-card__desc">
+                Restaurant narrative site — constraint-driven UI choices and presentation polish within an academic brief.
+              </p>
+              <ul class="chips" aria-label="Stack">
+                <li>Design</li>
+                <li>EC101A</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  class="btn btn--small btn--ghost"
+                  href="https://github.com/BIBHAB22/Design-Dynamo_EC101A"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Code</a>
+                <a
+                  class="btn btn--small btn--primary"
+                  href="https://yumyard-vert.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Live</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__visual project-card__visual--e" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Skillverse</h3>
+              <p class="project-card__role">Team · collaborative delivery · shared codebase</p>
+              <p class="project-card__desc">
+                Learning-paths product — coordinated frontend work, integration points, and release alongside teammates.
+              </p>
+              <ul class="chips" aria-label="Stack">
+                <li>Team</li>
+                <li>Product</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  class="btn btn--small btn--ghost"
+                  href="https://github.com/BABBS-CLG-PRJ/skillverse"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Code</a>
+                <a
+                  class="btn btn--small btn--primary"
+                  href="https://skillverse-mu.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Live</a>
+              </div>
+            </div>
+          </article>
         </div>
+      </section>
+
+      <section class="section section--contact" id="contact">
+        <header class="section__head">
+          <p class="eyebrow">Reach out</p>
+          <h2 class="section__title">Contact</h2>
+          <p class="section__lede">
+            Professional notes or collaboration — email is best. I’m not taking freelance client work through this site.
+          </p>
+        </header>
+        <div class="contact__grid">
+          <a class="contact-card" href="mailto:bibhabindia@gmail.com">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" focusable="false">
+                <path d="M4 4h16a2 2 0 012 2v.4l-10 5.4L2 6.4V6a2 2 0 012-2zm-2 4.1V18a2 2 0 002 2h16a2 2 0 002-2V8.1l-8.2 4.4a1 1 0 01-.96 0L2 8.1z" />
+              </svg>
+            </span>
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">bibhabindia@gmail.com</span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://linkedin.com/in/bibhab-mukhopadhyay-898303241"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" focusable="false">
+                <path
+                  d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5V8h3v11zM6.5 6.732A1.99 1.99 0 118.5 4.73a1.99 1.99 0 01-2 1.999zM20 19h-3v-5.434c0-1.303-.02-2.98-1.8-2.98-1.8 0-2.08 1.4-2.08 2.86V19h-3V8h2.9v1.56h.04c.4-.75 1.4-1.55 2.9-1.55 3.1 0 3.7 2.04 3.7 4.7V19z"
+                />
+              </svg>
+            </span>
+            <span class="contact-card__label">LinkedIn</span>
+            <span class="contact-card__value">Profile &amp; connect</span>
+          </a>
+          <a class="contact-card" href="https://github.com/BIBHAB22" target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" focusable="false">
+                <path
+                  d="M12 2C6.477 2 2 6.485 2 12.02c0 4.42 2.865 8.17 6.84 9.5.5.08.66-.22.66-.48 0-.24-.01-1.04-.01-1.9-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.04 1.53 1.04.9 1.51 2.35 1.08 2.92.83.1-.64.35-1.08.64-1.33-2.22-.25-4.55-1.12-4.55-4.99 0-1.1.39-2 1.04-2.7-.1-.25-.45-1.28.1-2.65 0 0 .84-.28 2.75 1.02A9.4 9.4 0 0112 6.85c.85.004 1.71.12 2.5.35 1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.4.1 2.65.65.7 1.04 1.6 1.04 2.7 0 3.88-2.35 4.74-4.59 4.99.36.31.68.92.68 1.86 0 1.34-.01 2.42-.01 2.75 0 .26.16.57.67.48A10.01 10.01 0 0022 12.02C22 6.485 17.522 2 12 2z"
+                />
+              </svg>
+            </span>
+            <span class="contact-card__label">GitHub</span>
+            <span class="contact-card__value">Open source &amp; code</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <p class="footer__name">Bibhab Mukhopadhyay</p>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer__copy">© <span data-year>2026</span> · Built with HTML, CSS, and JavaScript</p>
       </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2023 Bibhab Mukhopadhyay. All Rights Reserved.</p>
     </footer>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Bibhab Mukhopadhyay",
+        "url": "https://www.linkedin.com/in/bibhab-mukhopadhyay-898303241",
+        "email": "mailto:bibhabindia@gmail.com",
+        "sameAs": [
+          "https://linkedin.com/in/bibhab-mukhopadhyay-898303241",
+          "https://github.com/BIBHAB22"
+        ],
+        "jobTitle": "Software Developer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Pyro AI"
+        },
+        "description": "Software developer at Pyro AI focused on CRM — customer-facing web interfaces and integrations built with React and Node.js. Portfolio showcases personal projects separate from employer work.",
+        "alumniOf": { "@type": "EducationalOrganization", "name": "Academy of Technology" }
+      }
+    </script>
     <script src="script.js"></script>
   </body>
 </html>
