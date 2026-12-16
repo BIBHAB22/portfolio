@@ -107,17 +107,49 @@
 }
 
 /* Hero entrance */
-.word-up {
-  animation: word-up 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+.letter {
+  animation: letter-in 0.75s cubic-bezier(0.2, 0.9, 0.25, 1.15) backwards;
+}
+
+/* Hidden until the page is interactive, so the typing starts from empty */
+.title-in {
+  animation: title-in 0.2s 1s backwards;
+}
+
+.caret {
+  display: inline-block;
+  width: 0.12em;
+  height: 1em;
+  margin-left: 0.1em;
+  vertical-align: -0.12em;
+  background: currentColor;
+  animation: caret 0.9s steps(1) infinite;
 }
 
 .rise {
   animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
 }
 
-@keyframes word-up {
+@keyframes letter-in {
   from {
-    transform: translateY(110%);
+    opacity: 0;
+    color: var(--accent);
+    transform: translateX(2.5em) rotate(12deg);
+  }
+  60% {
+    color: var(--accent);
+  }
+}
+
+@keyframes title-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes caret {
+  50% {
+    opacity: 0;
   }
 }
 
