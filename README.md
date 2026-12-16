@@ -17,13 +17,13 @@ npm run dev
 
 - Copy, experience, case studies, skills and links: `app/src/data/content.ts`
 - Resume: replace `app/public/assets/Resume-Bibhab.pdf`
-- Photo: replace `app/src/assets/profile.jpg`
+- Photo: replace `app/src/assets/profile.jpg`, plus `favicon.png` and `apple-touch-icon.png` in `app/public/`
 - Page title and link-preview metadata: `app/index.html`
 
 ## Deploy
 
 GitHub Pages serves the root of `master`, so the built site is committed there. Edit files in `app/`, never the
-generated `index.html`, `favicon.svg`, `og.png` or `assets/` in the root.
+generated `index.html`, `favicon.png`, `apple-touch-icon.png`, `og.png` or `assets/` in the root.
 
 ```bash
 npm run release
